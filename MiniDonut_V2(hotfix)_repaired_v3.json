@@ -148,7 +148,7 @@
         26
       ],
       "flags": {},
-      "order": 60,
+      "order": 59,
       "mode": 0,
       "inputs": [
         {
@@ -239,7 +239,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 63,
+      "order": 62,
       "mode": 0,
       "inputs": [
         {
@@ -1435,45 +1435,6 @@
       "bgcolor": "#3f5159"
     },
     {
-      "id": 704,
-      "type": "PreviewImage",
-      "pos": [
-        2404.876220703125,
-        746.6045532226562
-      ],
-      "size": [
-        289.1397705078125,
-        246
-      ],
-      "flags": {
-        "collapsed": false
-      },
-      "order": 146,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "link": 13859
-        }
-      ],
-      "outputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "links": null
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "PreviewImage",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "8.0.2",
-          "input_ue_unconnectable": {}
-        }
-      }
-    },
-    {
       "id": 3285,
       "type": "SamplerCustomAdvanced",
       "pos": [
@@ -1552,7 +1513,7 @@
         26
       ],
       "flags": {},
-      "order": 59,
+      "order": 58,
       "mode": 0,
       "inputs": [
         {
@@ -2290,7 +2251,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 58,
+      "order": 57,
       "mode": 0,
       "inputs": [
         {
@@ -3411,71 +3372,6 @@
       }
     },
     {
-      "id": 14,
-      "type": "SDXL Empty Latent Image (rgthree)",
-      "pos": [
-        710.897705078125,
-        1378.7857666015625
-      ],
-      "size": [
-        277.20001220703125,
-        146
-      ],
-      "flags": {
-        "collapsed": false
-      },
-      "order": 27,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "slot_index": 0,
-          "links": [
-            20975
-          ]
-        },
-        {
-          "name": "CLIP_WIDTH",
-          "type": "INT",
-          "slot_index": 1,
-          "links": [
-            18587,
-            18590
-          ]
-        },
-        {
-          "name": "CLIP_HEIGHT",
-          "type": "INT",
-          "slot_index": 2,
-          "links": [
-            18588,
-            18589
-          ]
-        }
-      ],
-      "title": "Resolution",
-      "properties": {
-        "Node name for S&R": "SDXL Empty Latent Image (rgthree)",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "8.0.2",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        " 768 x 1344  (portrait)",
-        1,
-        1
-      ],
-      "widgets_values_named": {
-        "dimensions": " 768 x 1344  (portrait)",
-        "clip_scale": 1,
-        "batch_size": 1
-      }
-    },
-    {
       "id": 3263,
       "type": "BSZLatentOffsetXL",
       "pos": [
@@ -3487,7 +3383,7 @@
         58
       ],
       "flags": {},
-      "order": 57,
+      "order": 65,
       "mode": 0,
       "inputs": [
         {
@@ -3617,7 +3513,7 @@
         82
       ],
       "flags": {},
-      "order": 28,
+      "order": 27,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -5700,7 +5596,7 @@
         82
       ],
       "flags": {},
-      "order": 29,
+      "order": 28,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -5748,7 +5644,7 @@
         82
       ],
       "flags": {},
-      "order": 30,
+      "order": 29,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -5796,7 +5692,7 @@
       "flags": {
         "collapsed": false
       },
-      "order": 31,
+      "order": 30,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -5861,7 +5757,7 @@
       "flags": {
         "collapsed": false
       },
-      "order": 32,
+      "order": 31,
       "mode": 0,
       "inputs": [
         {
@@ -6051,328 +5947,6 @@
       }
     },
     {
-      "id": 1111,
-      "type": "DetailerForEachDebug",
-      "pos": [
-        2404.60498046875,
-        1129.57666015625
-      ],
-      "size": [
-        337.6000061035156,
-        680
-      ],
-      "flags": {
-        "collapsed": false
-      },
-      "order": 144,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 18316
-        },
-        {
-          "name": "segs",
-          "type": "SEGS",
-          "link": 21032
-        },
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 21137
-        },
-        {
-          "name": "clip",
-          "type": "CLIP",
-          "link": 20802
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 20803
-        },
-        {
-          "name": "positive",
-          "type": "CONDITIONING",
-          "link": 20744
-        },
-        {
-          "name": "negative",
-          "type": "CONDITIONING",
-          "link": 20745
-        },
-        {
-          "name": "detailer_hook",
-          "shape": 7,
-          "type": "DETAILER_HOOK",
-          "link": null
-        },
-        {
-          "name": "scheduler_func_opt",
-          "shape": 7,
-          "type": "SCHEDULER_FUNC",
-          "link": null
-        },
-        {
-          "name": "cfg",
-          "type": "FLOAT",
-          "widget": {
-            "name": "cfg"
-          },
-          "link": 20751
-        },
-        {
-          "name": "sampler_name",
-          "type": "COMBO",
-          "widget": {
-            "name": "sampler_name"
-          },
-          "link": 20757
-        },
-        {
-          "name": "scheduler",
-          "type": "COMBO",
-          "widget": {
-            "name": "scheduler"
-          },
-          "link": 20706
-        }
-      ],
-      "outputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "slot_index": 0,
-          "links": [
-            20701
-          ]
-        },
-        {
-          "name": "cropped",
-          "shape": 6,
-          "type": "IMAGE",
-          "slot_index": 1,
-          "links": [
-            13859
-          ]
-        },
-        {
-          "name": "cropped_refined",
-          "shape": 6,
-          "type": "IMAGE",
-          "slot_index": 2,
-          "links": null
-        },
-        {
-          "name": "cropped_refined_alpha",
-          "shape": 6,
-          "type": "IMAGE",
-          "links": null
-        },
-        {
-          "name": "cnet_images",
-          "shape": 6,
-          "type": "IMAGE",
-          "links": null
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "DetailerForEachDebug",
-        "ue_properties": {
-          "widget_ue_connectable": {
-            "cfg": true,
-            "sampler_name": true,
-            "scheduler": true
-          },
-          "version": "8.0.2",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        1024,
-        false,
-        1536,
-        692310629228237,
-        "randomize",
-        12,
-        4,
-        "dpmpp_3m_sde_gpu",
-        "karras",
-        0.41000000000000003,
-        15,
-        false,
-        false,
-        "",
-        1,
-        false,
-        20,
-        false,
-        false
-      ],
-      "widgets_values_named": {
-        "guide_size": 1024,
-        "guide_size_for": false,
-        "max_size": 1536,
-        "seed": 692310629228237,
-        "control_after_generate": "randomize",
-        "steps": 12,
-        "cfg": 4,
-        "sampler_name": "dpmpp_3m_sde_gpu",
-        "scheduler": "karras",
-        "denoise": 0.41000000000000003,
-        "feather": 15,
-        "noise_mask": false,
-        "force_inpaint": false,
-        "wildcard": "",
-        "cycle": 1,
-        "inpaint_model": false,
-        "noise_mask_feather": 20,
-        "tiled_encode": false,
-        "tiled_decode": false
-      }
-    },
-    {
-      "id": 1107,
-      "type": "ImpactSimpleDetectorSEGS",
-      "pos": [
-        2573.198802906196,
-        1063.7935252864609
-      ],
-      "size": [
-        315,
-        310
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 142,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "bbox_detector",
-          "type": "BBOX_DETECTOR",
-          "link": 16109
-        },
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 18317
-        },
-        {
-          "name": "sam_model_opt",
-          "shape": 7,
-          "type": "SAM_MODEL",
-          "link": 8872
-        },
-        {
-          "name": "segm_detector_opt",
-          "shape": 7,
-          "type": "SEGM_DETECTOR",
-          "link": 16111
-        }
-      ],
-      "outputs": [
-        {
-          "name": "SEGS",
-          "type": "SEGS",
-          "slot_index": 0,
-          "links": [
-            21031
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ImpactSimpleDetectorSEGS",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "8.0.2",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        0.71,
-        0,
-        1.5,
-        10,
-        0.5,
-        0,
-        0,
-        0.7,
-        0
-      ],
-      "widgets_values_named": {
-        "bbox_threshold": 0.71,
-        "bbox_dilation": 0,
-        "crop_factor": 1.5,
-        "drop_size": 10,
-        "sub_threshold": 0.5,
-        "sub_dilation": 0,
-        "sub_bbox_expansion": 0,
-        "sam_mask_hint_threshold": 0.7,
-        "post_dilation": 0
-      }
-    },
-    {
-      "id": 3321,
-      "type": "ImpactSEGSOrderedFilter",
-      "pos": [
-        2450.8714334005417,
-        1068.178196095852
-      ],
-      "size": [
-        315,
-        150
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 143,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "segs",
-          "type": "SEGS",
-          "link": 21031
-        }
-      ],
-      "outputs": [
-        {
-          "name": "filtered_SEGS",
-          "type": "SEGS",
-          "slot_index": 0,
-          "links": [
-            21032
-          ]
-        },
-        {
-          "name": "remained_SEGS",
-          "type": "SEGS",
-          "links": null
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ImpactSEGSOrderedFilter",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "8.0.2",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        "area(=w*h)",
-        true,
-        0,
-        1
-      ],
-      "widgets_values_named": {
-        "target": "area(=w*h)",
-        "order": true,
-        "take_start": 0,
-        "take_count": 1
-      }
-    },
-    {
       "id": 3231,
       "type": "Wildcard Processor",
       "pos": [
@@ -6386,7 +5960,7 @@
       "flags": {
         "collapsed": false
       },
-      "order": 33,
+      "order": 32,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -6557,7 +6131,7 @@
       "flags": {
         "collapsed": false
       },
-      "order": 34,
+      "order": 33,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -6813,7 +6387,7 @@
         90
       ],
       "flags": {},
-      "order": 35,
+      "order": 34,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -6863,7 +6437,7 @@
         70
       ],
       "flags": {},
-      "order": 36,
+      "order": 35,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -6912,7 +6486,7 @@
         120
       ],
       "flags": {},
-      "order": 37,
+      "order": 36,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -7013,7 +6587,7 @@
         82
       ],
       "flags": {},
-      "order": 61,
+      "order": 60,
       "mode": 0,
       "inputs": [
         {
@@ -7172,7 +6746,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 38,
+      "order": 37,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -7217,7 +6791,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 39,
+      "order": 38,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -7260,7 +6834,7 @@
         266
       ],
       "flags": {},
-      "order": 62,
+      "order": 61,
       "mode": 0,
       "inputs": [
         {
@@ -7351,7 +6925,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 147,
+      "order": 146,
       "mode": 0,
       "inputs": [
         {
@@ -7599,7 +7173,7 @@
         145.9375
       ],
       "flags": {},
-      "order": 148,
+      "order": 147,
       "mode": 4,
       "inputs": [
         {
@@ -7653,7 +7227,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 149,
+      "order": 148,
       "mode": 0,
       "inputs": [
         {
@@ -7701,7 +7275,7 @@
         190
       ],
       "flags": {},
-      "order": 40,
+      "order": 39,
       "mode": 0,
       "showAdvanced": true,
       "inputs": [],
@@ -7759,7 +7333,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 64,
+      "order": 63,
       "mode": 0,
       "inputs": [
         {
@@ -7978,72 +7552,6 @@
       }
     },
     {
-      "id": 3037,
-      "type": "ImageColorMatch+",
-      "pos": [
-        2437.3080525787154,
-        1029.4716591039298
-      ],
-      "size": [
-        210,
-        170
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 141,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 20117
-        },
-        {
-          "name": "reference",
-          "type": "IMAGE",
-          "link": 21208
-        },
-        {
-          "name": "reference_mask",
-          "shape": 7,
-          "type": "MASK",
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "slot_index": 0,
-          "links": [
-            18316,
-            18317
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ImageColorMatch+",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "8.0.2",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        "LAB",
-        1,
-        "auto",
-        0
-      ],
-      "widgets_values_named": {
-        "color_space": "LAB",
-        "factor": 1,
-        "device": "auto",
-        "batch_size": 0
-      }
-    },
-    {
       "id": 3142,
       "type": "ImageCASharpening+",
       "pos": [
@@ -8133,121 +7641,6 @@
         },
         "cnr_id": "comfy-core",
         "ver": "0.37.1"
-      }
-    },
-    {
-      "id": 3311,
-      "type": "ImageResize+",
-      "pos": [
-        1694.197998046875,
-        1445.0565185546875
-      ],
-      "size": [
-        315,
-        218
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 65,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 21211
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "slot_index": 0,
-          "links": [
-            21021
-          ]
-        },
-        {
-          "name": "width",
-          "type": "INT",
-          "links": null
-        },
-        {
-          "name": "height",
-          "type": "INT",
-          "links": null
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ImageResize+",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "8.0.2",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        1024,
-        1024,
-        "nearest",
-        "keep proportion",
-        "always",
-        0
-      ],
-      "widgets_values_named": {
-        "width": 1024,
-        "height": 1024,
-        "interpolation": "nearest",
-        "method": "keep proportion",
-        "condition": "always",
-        "multiple_of": 0
-      }
-    },
-    {
-      "id": 3309,
-      "type": "VAEEncode",
-      "pos": [
-        1711.4290771484375,
-        1491.517333984375
-      ],
-      "size": [
-        210,
-        46
-      ],
-      "flags": {
-        "collapsed": true
-      },
-      "order": 80,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "pixels",
-          "type": "IMAGE",
-          "link": 21021
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 21154
-        }
-      ],
-      "outputs": [
-        {
-          "name": "LATENT",
-          "type": "LATENT",
-          "slot_index": 0,
-          "links": [
-            21100
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "VAEEncode",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "8.0.2",
-          "input_ue_unconnectable": {}
-        }
       }
     },
     {
@@ -8363,7 +7756,7 @@
         314
       ],
       "flags": {},
-      "order": 41,
+      "order": 40,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -8399,6 +7792,572 @@
         "image": "WhatsApp Image 2026-12-06 at 11.21.02.jpeg",
         "upload": "image"
       }
+    },
+    {
+      "id": 3311,
+      "type": "ImageResize+",
+      "pos": [
+        1688.614090157165,
+        1080.9857241455747
+      ],
+      "size": [
+        315,
+        218
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 64,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 21211
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            21021
+          ]
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageResize+",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        1024,
+        1024,
+        "nearest",
+        "keep proportion",
+        "always",
+        0
+      ],
+      "widgets_values_named": {
+        "width": 1024,
+        "height": 1024,
+        "interpolation": "nearest",
+        "method": "keep proportion",
+        "condition": "always",
+        "multiple_of": 0
+      }
+    },
+    {
+      "id": 3309,
+      "type": "VAEEncode",
+      "pos": [
+        1693.560571901365,
+        1122.9794132634936
+      ],
+      "size": [
+        210,
+        46
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 80,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "pixels",
+          "type": "IMAGE",
+          "link": 21021
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 21154
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            21100
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEEncode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      }
+    },
+    {
+      "id": 3037,
+      "type": "ImageColorMatch+",
+      "pos": [
+        2440.664270694244,
+        790.3411183725334
+      ],
+      "size": [
+        210,
+        170
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 141,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 20117
+        },
+        {
+          "name": "reference",
+          "type": "IMAGE",
+          "link": 21208
+        },
+        {
+          "name": "reference_mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            18316,
+            18317
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImageColorMatch+",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "LAB",
+        1,
+        "auto",
+        0
+      ],
+      "widgets_values_named": {
+        "color_space": "LAB",
+        "factor": 1,
+        "device": "auto",
+        "batch_size": 0
+      }
+    },
+    {
+      "id": 1107,
+      "type": "ImpactSimpleDetectorSEGS",
+      "pos": [
+        2448.179678102763,
+        841.4440751327055
+      ],
+      "size": [
+        315,
+        310
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 142,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "bbox_detector",
+          "type": "BBOX_DETECTOR",
+          "link": 16109
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 18317
+        },
+        {
+          "name": "sam_model_opt",
+          "shape": 7,
+          "type": "SAM_MODEL",
+          "link": 8872
+        },
+        {
+          "name": "segm_detector_opt",
+          "shape": 7,
+          "type": "SEGM_DETECTOR",
+          "link": 16111
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SEGS",
+          "type": "SEGS",
+          "slot_index": 0,
+          "links": [
+            21031
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImpactSimpleDetectorSEGS",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        0.71,
+        0,
+        1.5,
+        10,
+        0.5,
+        0,
+        0,
+        0.7,
+        0
+      ],
+      "widgets_values_named": {
+        "bbox_threshold": 0.71,
+        "bbox_dilation": 0,
+        "crop_factor": 1.5,
+        "drop_size": 10,
+        "sub_threshold": 0.5,
+        "sub_dilation": 0,
+        "sub_bbox_expansion": 0,
+        "sam_mask_hint_threshold": 0.7,
+        "post_dilation": 0
+      }
+    },
+    {
+      "id": 3321,
+      "type": "ImpactSEGSOrderedFilter",
+      "pos": [
+        2453.388596987188,
+        891.1376905017293
+      ],
+      "size": [
+        315,
+        150
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 143,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "segs",
+          "type": "SEGS",
+          "link": 21031
+        }
+      ],
+      "outputs": [
+        {
+          "name": "filtered_SEGS",
+          "type": "SEGS",
+          "slot_index": 0,
+          "links": [
+            21032
+          ]
+        },
+        {
+          "name": "remained_SEGS",
+          "type": "SEGS",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ImpactSEGSOrderedFilter",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "area(=w*h)",
+        true,
+        0,
+        1
+      ],
+      "widgets_values_named": {
+        "target": "area(=w*h)",
+        "order": true,
+        "take_start": 0,
+        "take_count": 1
+      }
+    },
+    {
+      "id": 1111,
+      "type": "DetailerForEachDebug",
+      "pos": [
+        2410.478362170925,
+        933.2379003978391
+      ],
+      "size": [
+        337.6000061035156,
+        680
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 144,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 18316
+        },
+        {
+          "name": "segs",
+          "type": "SEGS",
+          "link": 21032
+        },
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 21137
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 20802
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 20803
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 20744
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 20745
+        },
+        {
+          "name": "detailer_hook",
+          "shape": 7,
+          "type": "DETAILER_HOOK",
+          "link": null
+        },
+        {
+          "name": "scheduler_func_opt",
+          "shape": 7,
+          "type": "SCHEDULER_FUNC",
+          "link": null
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": 20751
+        },
+        {
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": 20757
+        },
+        {
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": 20706
+        }
+      ],
+      "outputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            20701
+          ]
+        },
+        {
+          "name": "cropped",
+          "shape": 6,
+          "type": "IMAGE",
+          "slot_index": 1,
+          "links": []
+        },
+        {
+          "name": "cropped_refined",
+          "shape": 6,
+          "type": "IMAGE",
+          "slot_index": 2,
+          "links": null
+        },
+        {
+          "name": "cropped_refined_alpha",
+          "shape": 6,
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "cnet_images",
+          "shape": 6,
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "DetailerForEachDebug",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "cfg": true,
+            "sampler_name": true,
+            "scheduler": true
+          },
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        1024,
+        false,
+        1536,
+        692310629228237,
+        "randomize",
+        12,
+        4,
+        "dpmpp_3m_sde_gpu",
+        "karras",
+        0.41000000000000003,
+        15,
+        false,
+        false,
+        "",
+        1,
+        false,
+        20,
+        false,
+        false
+      ],
+      "widgets_values_named": {
+        "guide_size": 1024,
+        "guide_size_for": false,
+        "max_size": 1536,
+        "seed": 692310629228237,
+        "control_after_generate": "randomize",
+        "steps": 12,
+        "cfg": 4,
+        "sampler_name": "dpmpp_3m_sde_gpu",
+        "scheduler": "karras",
+        "denoise": 0.41000000000000003,
+        "feather": 15,
+        "noise_mask": false,
+        "force_inpaint": false,
+        "wildcard": "",
+        "cycle": 1,
+        "inpaint_model": false,
+        "noise_mask_feather": 20,
+        "tiled_encode": false,
+        "tiled_decode": false
+      }
+    },
+    {
+      "id": 14,
+      "type": "SDXL Empty Latent Image (rgthree)",
+      "pos": [
+        710.897705078125,
+        1378.7857666015625
+      ],
+      "size": [
+        277.20001220703125,
+        146
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 41,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            20975
+          ]
+        },
+        {
+          "name": "CLIP_WIDTH",
+          "type": "INT",
+          "slot_index": 1,
+          "links": [
+            18587,
+            18590
+          ]
+        },
+        {
+          "name": "CLIP_HEIGHT",
+          "type": "INT",
+          "slot_index": 2,
+          "links": [
+            18588,
+            18589
+          ]
+        }
+      ],
+      "title": "Resolution",
+      "properties": {
+        "Node name for S&R": "SDXL Empty Latent Image (rgthree)",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "8.0.2",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        " 768 x 1344  (portrait)",
+        1,
+        1
+      ],
+      "widgets_values_named": {
+        "dimensions": " 768 x 1344  (portrait)",
+        "clip_scale": 1,
+        "batch_size": 1
+      }
     }
   ],
   "links": [
@@ -8432,14 +8391,6 @@
       0,
       1261,
       2,
-      "IMAGE"
-    ],
-    [
-      13859,
-      1111,
-      1,
-      704,
-      0,
       "IMAGE"
     ],
     [
@@ -10272,10 +10223,10 @@
       "id": 18,
       "title": "#6 Female Face Detailer",
       "bounding": [
-        2397.474853515625,
-        677.1738891601562,
-        348.3797912597656,
-        1627.0272216796875
+        2400.8310716311535,
+        708.2189067287931,
+        354.43862079391374,
+        912.705230136142
       ],
       "color": "#3f789e",
       "flags": {}
@@ -10286,8 +10237,8 @@
       "bounding": [
         1647.8720703125,
         774.4373168945312,
-        238.27032470703125,
-        736.5420532226562
+        239.38710628497324,
+        356.83631672235424
       ],
       "color": "#3f789e",
       "flags": {}
@@ -10757,10 +10708,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 1.1918176537731606,
+      "scale": 0.6727499949328093,
       "offset": [
-        -2386.3369028746088,
-        -1456.1360551608461
+        -640.4455091397213,
+        -1317.3881036766625
       ]
     },
     "groupNodes": {},
